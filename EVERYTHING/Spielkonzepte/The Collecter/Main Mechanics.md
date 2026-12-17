@@ -49,7 +49,7 @@ Here the player needs only to put one bar of any eligible material down aswell a
 Yes a bug, every sword can optionally be induced with an insects life. Every insect will have different effects when applied to a weapon. Swordhandles can be found while fishing, exploring, diving, mining or just as drops from enemies.
 
 
-## Materials
+## Materials (WIP)
 
 There is a bunch of different materials to find throughout the game. Each material type has their strengths and weaknesses, though some might be stronger than others.
 
