@@ -10,7 +10,7 @@ Das Spiel findet auf einer gerasterten Karte statt. Jedes Spielbrett wird zu Beg
 - Basis - Dieses Gebäude gilt es zu verteidigen
 - Pfad - Der Weg, den gegnerische Einheiten befolgen, um die Basis zu erreichen
 - Felder - Hier können Gebäude platziert werden
-- Spezialfelder - Hier können spezielle Gebäude gefunden werden, die nicht platziert werden können
+- Spezialfelder - Hier können spezielle Gebäude gefunden werden, die nicht platziert werden können und jeweils spezifische Funktionen haben. (Seltenheitsgeordnet)
 
 
 #### In-Run-Progression
@@ -29,4 +29,7 @@ Der Spieler besitzt einige grundlegende Statistiken und Ressourcen, welche einen
 Zu diesen gehören folgende Ressourcen:
 - Münzen
 - HP (wird auch als Ressource verwendet)
-- 
+
+#### Seltenheitsordnung
+Viele Elemente besitzen eine Seltenheitsordnung, die im gesamten Spiel konstant bleibt. Ob Karten, Spezialgebäude oder Items - Jedes Element ist einem Seltenheitsgrad zugeordnet.
+Die Seltenheitsordnung wird durch folgende Kategorien dargestellt:
