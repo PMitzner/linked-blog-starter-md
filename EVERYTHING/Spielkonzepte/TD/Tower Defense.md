@@ -35,4 +35,5 @@ Viele Elemente besitzen eine Seltenheitsordnung, die im gesamten Spiel konstant 
 Die Seltenheitsordnung wird durch folgende Kategorien dargestellt:
 - ==🟢Gewöhnlich - Common==
 - ==🔵Selten - Rare==
+- ==🟣Besonders - Special==
 - 
