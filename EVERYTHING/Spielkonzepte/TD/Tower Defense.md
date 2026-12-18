@@ -33,7 +33,7 @@ Zu diesen gehören folgende Ressourcen:
 #### Seltenheitsordnung
 Viele Elemente besitzen eine Seltenheitsordnung, die im gesamten Spiel konstant bleibt. Ob Karten, Spezialgebäude oder Items - Jedes Element ist einem Seltenheitsgrad zugeordnet.
 Die Seltenheitsordnung wird durch folgende Kategorien dargestellt:
-- ==🟢Gewöhnlich - Common==
-- ==🔵Selten - Rare==
-- ==🟣Besonders - Special==
-- 
+- Gewöhnlich - Common
+- Selten - Rare
+- Besonders - Special
+- Spektral - Spectral
