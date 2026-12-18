@@ -36,4 +36,6 @@ Die Seltenheitsordnung wird durch folgende Kategorien dargestellt:
 - Gewöhnlich - Common
 - Selten - Rare
 - Besonders - Special
-- Golden
+- Gold - Golden
+
+

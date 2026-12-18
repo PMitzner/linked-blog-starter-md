@@ -3,6 +3,8 @@ Gewöhnlich - Common
 
 Selten - Rare
 
+
 Besonders - Special
 
-Golden
+
+Gold - Golden
